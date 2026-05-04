@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="2.1(1)/2.1(1).vcxproj" Id="4eccb727-c7d6-4615-b9ec-57b32b931f83" />
+  <Project Path="2.1(2)/2.1(2).vcxproj" Id="674addab-1179-4825-88c9-e9109f3ce58a" />
+  <Project Path="2.1_3/2.1_3.vcxproj" Id="41cae4d6-eaac-4141-9e26-6c9a2c3df315" />
+  <Project Path="2.1_4/2.1_4.vcxproj" Id="1fda426b-f357-4282-a3e9-448953aad740" />
+  <Project Path="2/2.vcxproj" Id="84ffdadc-6ac3-4d01-9371-5fec6a198706" />
+  <Project Path="checkopenmp/checkopenmp.vcxproj" Id="f368cb00-a9e5-4342-b5fb-bbeed3bc448f" />
+  <Project Path="Openmp/Openmp.vcxproj" Id="ed86d27e-f604-4ced-9669-cbc1a841517a" />
+</Solution>
